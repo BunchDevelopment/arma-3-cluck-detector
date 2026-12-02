@@ -1,0 +1,10 @@
+name = "Cluck Detector";
+author = "Brandon";
+tooltip = "Chicken on a Stick";
+tooltipOwned = "Chicken on a Stick";
+overview = "Adds a pistol-slot mine detector: a chicken on a stick. It clucks faster as the chicken gets closer to a mine. There are no markers and no lights. The vanilla mine detector is unchanged. With ACE, it uses the same on/off and headphone controls as the VMM3.";
+description = "A sidearm mine detector that is a chicken on a stick.";
+actionName = "GitHub";
+action = "https://github.com/BunchDevelopment/arma-3-cluck-detector";
+hideName = 0;
+hidePicture = 1;
